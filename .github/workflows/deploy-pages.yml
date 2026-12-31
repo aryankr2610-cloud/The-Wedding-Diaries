@@ -31,11 +31,7 @@ jobs:
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            styles.css
-            script.js
-            Kudmayi (Film Version)_spotdown.org.mp3
+          path: .
 
       - name: Deploy website
         id: deployment
