@@ -15,7 +15,8 @@ Static wedding invitation website for the April 16–19 celebrations in Ranchi, 
    ```
 
 3. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
-4. The included workflow deploys the site after the push. Once it finishes, share:
+   The repository already includes its deployment workflow, so you do not need to choose a suggested template.
+4. The workflow deploys the site after each push to `main`. You can also run it manually from the **Actions** tab. Once it finishes, share:
 
    `https://aryankr2610-cloud.github.io/The-Wedding-Diaries/`
 
